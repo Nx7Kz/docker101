@@ -1,0 +1,59 @@
+//แสดงเวอร์ชั่น
+docker -v 
+
+//
+docker run hello-world
+
+//
+docker ps
+docker ps --all
+
+//
+docker stop
+
+//
+docker start 
+
+//
+docker create 
+
+//
+docker rm
+
+//
+docker run nginx
+
+//
+docker exec -it 5b4f6d0f4035 sh
+
+//
+docker exec -it 5b4f6d0f4035 bash
+
+//
+docker run -p 80:80 nginx
+
+//
+docker pull wordpress
+docker pull mysql:5.7
+docker pull phpmyadmin/phpmyadmin
+
+//
+docker network create wordpress
+docker network ls
+
+//
+docker run --name mysql --network wordpress -e MYSQL_ROOT_PASSWORD=1111 -e MYSQL_DATABASE=wordpress_db -e MYSQL_USER=wordpress -e MYSQL_PASSWORD=wordpress -d mysql:5.7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
